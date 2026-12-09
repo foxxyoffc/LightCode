@@ -1,0 +1,23 @@
+
+# Android build
+.gradle/
+build/
+**/build/
+local.properties
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+key.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

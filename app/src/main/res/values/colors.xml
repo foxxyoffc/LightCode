@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lightcode_navy">#061024</color>
+    <color name="lightcode_navy_deep">#030815</color>
+    <color name="lightcode_blue">#2F7BFF</color>
+    <color name="lightcode_cyan">#00E5FF</color>
+    <color name="ic_launcher_background">#061024</color>
+</resources>

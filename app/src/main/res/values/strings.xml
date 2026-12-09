@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LightCode</string>
+    <string name="brand_tagline">Belajar teknologi. Naik level. Kuasai masa depan.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_quest">Quest</string>
+    <string name="nav_profile">Profil</string>
+    <string name="action_continue">Lanjutkan</string>
+    <string name="action_start">Mulai</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_next">Lanjut</string>
+    <string name="action_skip">Lewati</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_claim">Klaim</string>
+    <string name="action_claim_reward">Klaim hadiah</string>
+    <string name="action_start_quest">Mulai quest</string>
+    <string name="action_copy">Salin</string>
+    <string name="action_copied">Tersalin</string>
+    <string name="loading">Memuat…</string>
+    <string name="offline_mode">Mode offline</string>
+    <string name="offline_banner">Data tersimpan di perangkat. Backend belum dikonfigurasi.</string>
+    <string name="coming_soon">Segera hadir</string>
+    <string name="error_generic">Terjadi kesalahan. Coba lagi.</string>
+    <string name="reminder_channel_name">Pengingat belajar LightCode</string>
+    <string name="reminder_channel_description">Pengingat lokal harian untuk kembali belajar.</string>
+    <string name="reminder_title">Waktunya satu level lagi</string>
+    <string name="reminder_text">Streak-mu menunggu. Buka LightCode dan selesaikan satu langkah kecil hari ini.</string>
+</resources>

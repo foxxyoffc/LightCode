@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LightCode</string>
+    <string name="brand_tagline">Learn technology. Level up. Own the future.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_quest">Quest</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_start">Start</string>
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_close">Close</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_claim">Claim</string>
+    <string name="action_claim_reward">Claim reward</string>
+    <string name="action_start_quest">Start quest</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="loading">Loading…</string>
+    <string name="offline_mode">Offline mode</string>
+    <string name="offline_banner">Data is stored on this device. Backend is not configured.</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="reminder_channel_name">LightCode learning reminders</string>
+    <string name="reminder_channel_description">A daily local reminder to come back and learn.</string>
+    <string name="reminder_title">Time for one more level</string>
+    <string name="reminder_text">Your streak is waiting. Open LightCode and complete one small step today.</string>
+</resources>
