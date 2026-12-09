@@ -412,5 +412,5 @@ The app stores data with Room and DataStore. Passwords and recovery codes are ha
 </p>
 
 <p align="center">
-  <sub> Dibuat dengan ❤️ oleh <strong>Foxxy Offc</strong> · LightCode v1.0.0 · Native Android · Offline-first </sub>
+  <sub> ©2026 LightCode By <strong>Foxxy Offc</strong> · All Right Reserved </sub>
 </p>
