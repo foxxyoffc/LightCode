@@ -1,0 +1,331 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" role="img" aria-labelledby="previewTitle previewDesc">
+  <title id="previewTitle">LightCode app preview</title>
+  <desc id="previewDesc">Animated phone mockup showing the LightCode home screen, XP progress, daily quests, achievements, and offline-first design.</desc>
+  <defs>
+    <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030815"/>
+      <stop offset=".52" stop-color="#061024"/>
+      <stop offset="1" stop-color="#0B1B35"/>
+    </linearGradient>
+    <radialGradient id="p-blue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2F7BFF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p-cyan" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p-violet" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7C6BFF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7C6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6AA4FF"/>
+      <stop offset=".5" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <linearGradient id="p-cta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".6" stop-color="#2F7BFF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <linearGradient id="p-progress" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#2F7BFF"/>
+    </linearGradient>
+    <linearGradient id="p-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <pattern id="p-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#2F7BFF" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="p-grid-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="p-grid-mask">
+      <rect width="1100" height="720" fill="url(#p-grid-fade)"/>
+    </mask>
+    <filter id="p-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <filter id="p-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="p-shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000000" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="p-round">
+      <rect width="1100" height="720" rx="32"/>
+    </clipPath>
+    <clipPath id="p-screen">
+      <rect x="402" y="67" width="296" height="586" rx="38"/>
+    </clipPath>
+    <clipPath id="p-phone">
+      <rect x="384" y="48" width="332" height="622" rx="52"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#p-round)">
+    <rect width="1100" height="720" fill="url(#p-bg)"/>
+    <rect width="1100" height="720" fill="url(#p-grid)" mask="url(#p-grid-mask)"/>
+
+    <g filter="url(#p-blur)" opacity=".9">
+      <circle cx="180" cy="130" r="230" fill="url(#p-blue)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;36 22;-18 10;0 0" dur="19s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="940" cy="610" r="250" fill="url(#p-violet)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-34 -20;20 -8;0 0" dur="23s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="830" cy="90" r="180" fill="url(#p-cyan)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;24 24;-12 10;0 0" dur="17s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#00E5FF" opacity=".08">
+      <text x="42" y="80">fun main()</text>
+      <text x="42" y="108">level++</text>
+      <text x="42" y="136">xp += 120</text>
+      <text x="900" y="260">SELECT *</text>
+      <text x="900" y="288">FROM quests</text>
+      <text x="900" y="316">WHERE done</text>
+      <text x="62" y="640">learn. build. repeat.</text>
+    </g>
+
+    <g opacity=".5">
+      <circle cx="550" cy="360" r="280" fill="none" stroke="#2F7BFF" stroke-opacity=".2" stroke-width="1.4" stroke-dasharray="2 12">
+        <animateTransform attributeName="transform" type="rotate" from="0 550 360" to="360 550 360" dur="48s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="550" cy="360" r="230" fill="none" stroke="#00E5FF" stroke-opacity=".14" stroke-width="1" stroke-dasharray="24 18">
+        <animateTransform attributeName="transform" type="rotate" from="360 550 360" to="0 550 360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- phone -->
+    <g filter="url(#p-shadow)">
+      <rect x="384" y="48" width="332" height="622" rx="52" fill="#0B1B35" stroke="#2F7BFF" stroke-opacity=".45"/>
+      <rect x="390" y="54" width="320" height="610" rx="47" fill="#071224" stroke="#6AA4FF" stroke-opacity=".16"/>
+      <rect x="402" y="67" width="296" height="586" rx="38" fill="#030815"/>
+      <rect x="382" y="170" width="4" height="52" rx="2" fill="#102646"/>
+      <rect x="382" y="232" width="4" height="34" rx="2" fill="#102646"/>
+      <rect x="716" y="202" width="4" height="64" rx="2" fill="#102646"/>
+      <rect x="504" y="74" width="92" height="18" rx="9" fill="#020A18"/>
+      <circle cx="586" cy="83" r="3" fill="#102646"/>
+    </g>
+
+    <g clip-path="url(#p-screen)">
+      <rect x="402" y="67" width="296" height="586" fill="#030815"/>
+      <ellipse cx="550" cy="80" rx="190" ry="90" fill="url(#p-blue)" opacity=".55"/>
+      <rect x="402" y="67" width="296" height="586" fill="url(#p-grid)" opacity=".35"/>
+
+      <!-- status bar -->
+      <text x="420" y="99" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#D7E4F7">9:41</text>
+      <g fill="#D7E4F7" opacity=".8">
+        <rect x="640" y="92" width="2.5" height="7" rx="1"/>
+        <rect x="645" y="90" width="2.5" height="9" rx="1"/>
+        <rect x="650" y="88" width="2.5" height="11" rx="1"/>
+        <rect x="655" y="86" width="2.5" height="13" rx="1"/>
+        <rect x="664" y="89" width="13" height="9" rx="2.5" fill="none" stroke="#D7E4F7" stroke-opacity=".7"/>
+        <rect x="666" y="91" width="8" height="5" rx="1"/>
+      </g>
+
+      <!-- header -->
+      <text x="420" y="130" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F2F7FF">Halo, Foxxy</text>
+      <text x="420" y="147" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">Siap naik level hari ini?</text>
+      <circle cx="670" cy="132" r="15" fill="url(#p-brand)"/>
+      <text x="670" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#04101F">FO</text>
+      <circle cx="682" cy="120" r="4" fill="#35E0A1" stroke="#030815" stroke-width="2"/>
+
+      <!-- xp card -->
+      <rect x="420" y="164" width="260" height="92" rx="18" fill="#0B1B35" fill-opacity=".88" stroke="#2F7BFF" stroke-opacity=".28"/>
+      <circle cx="454" cy="210" r="22" fill="none" stroke="#102646" stroke-width="4"/>
+      <circle cx="454" cy="210" r="22" fill="none" stroke="url(#p-ring)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138" stroke-dashoffset="52" transform="rotate(-90 454 210)">
+        <animate attributeName="stroke-dashoffset" values="138;52;52;138" keyTimes="0;.35;.85;1" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <text x="454" y="214" text-anchor="middle" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F2F7FF">12</text>
+      <text x="454" y="226" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="5.5" letter-spacing=".8" fill="#6F82A3">LVL</text>
+      <text x="488" y="202" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F2F7FF">2,480 XP</text>
+      <text x="488" y="218" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" fill="#8EA4C4">Menuju Level 13</text>
+      <text x="664" y="202" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" fill="#00E5FF">62%</text>
+      <rect x="488" y="232" width="172" height="6" rx="3" fill="#102646"/>
+      <rect x="488" y="232" height="6" rx="3" fill="url(#p-progress)">
+        <animate attributeName="width" values="0;115;115;0" keyTimes="0;.35;.85;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- continue card -->
+      <rect x="420" y="270" width="260" height="105" rx="18" fill="url(#p-cta)" fill-opacity=".12" stroke="#00E5FF" stroke-opacity=".34"/>
+      <rect x="420" y="270" width="260" height="105" rx="18" fill="#071224" fill-opacity=".38"/>
+      <text x="436" y="292" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.4" fill="#00E5FF">ANDROID DEVELOPMENT</text>
+      <text x="436" y="313" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F2F7FF">Level 12 · State &amp; UI</text>
+      <text x="436" y="329" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8" fill="#8EA4C4">Compose · ViewModel · Room</text>
+      <rect x="436" y="342" width="184" height="5" rx="2.5" fill="#102646"/>
+      <rect x="436" y="342" height="5" rx="2.5" fill="url(#p-progress)">
+        <animate attributeName="width" values="0;108;108;0" keyTimes="0;.4;.86;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="634" y="347" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" fill="#00E5FF">62%</text>
+      <text x="436" y="362" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#00E5FF">Lanjutkan belajar →</text>
+      <circle cx="660" cy="358" r="12" fill="#00E5FF" fill-opacity=".12" stroke="#00E5FF" stroke-opacity=".34"/>
+      <path d="M656 354l6 4-6 4" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- daily quest card -->
+      <rect x="420" y="390" width="260" height="110" rx="18" fill="#0B1B35" fill-opacity=".88" stroke="#2F7BFF" stroke-opacity=".22"/>
+      <text x="436" y="412" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#F2F7FF">Daily Quest</text>
+      <text x="664" y="412" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" fill="#35E0A1">3 / 3</text>
+      <g>
+        <circle cx="443" cy="432" r="7" fill="#35E0A1" fill-opacity=".12" stroke="#35E0A1" stroke-opacity=".4"/>
+        <path d="M439.5 432l2.5 2.5 4.5-5.5" fill="none" stroke="#35E0A1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="458" y="435" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#D7E4F7">Selesaikan 1 level</text>
+        <circle cx="443" cy="454" r="7" fill="#35E0A1" fill-opacity=".12" stroke="#35E0A1" stroke-opacity=".4"/>
+        <path d="M439.5 454l2.5 2.5 4.5-5.5" fill="none" stroke="#35E0A1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="458" y="457" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#D7E4F7">Kumpulkan 100 XP</text>
+        <circle cx="443" cy="476" r="7" fill="#35E0A1" fill-opacity=".12" stroke="#35E0A1" stroke-opacity=".4"/>
+        <path d="M439.5 476l2.5 2.5 4.5-5.5" fill="none" stroke="#35E0A1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="458" y="479" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#D7E4F7">Buka 1 Cyber Lab</text>
+      </g>
+      <text x="664" y="486" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="7" fill="#FFC857">+60 XP</text>
+
+      <!-- logic challenge -->
+      <rect x="420" y="510" width="260" height="52" rx="16" fill="#0B1B35" fill-opacity=".88" stroke="#7C6BFF" stroke-opacity=".28"/>
+      <rect x="434" y="522" width="28" height="28" rx="9" fill="#7C6BFF" fill-opacity=".14" stroke="#7C6BFF" stroke-opacity=".34"/>
+      <text x="448" y="541" text-anchor="middle" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#B8B0FF">?</text>
+      <text x="472" y="534" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#F2F7FF">Logic Challenge</text>
+      <text x="472" y="547" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8" fill="#8EA4C4">15 soal · 5 menit</text>
+      <path d="M660 532l5 4-5 4" fill="none" stroke="#7C6BFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- bottom nav -->
+      <rect x="410" y="604" width="280" height="38" rx="19" fill="#071224" fill-opacity=".94" stroke="#2F7BFF" stroke-opacity=".2"/>
+      <rect x="422" y="610" width="46" height="26" rx="13" fill="#00E5FF" fill-opacity=".12"/>
+      <path d="M439 622l7-6 7 6v7h-14z" fill="none" stroke="#00E5FF" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M446 629v-5h0" stroke="#00E5FF" stroke-width="1.4"/>
+      <path d="M497 617h9v3h-9zM497 623h9v3h-9zM497 629h6v3h-6z" fill="none" stroke="#6F82A3" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M562 618h9v8h-9zM563 618v-2h7v2M564 622h5M564 625h5" fill="none" stroke="#6F82A3" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="648" cy="620" r="4" fill="none" stroke="#6F82A3" stroke-width="1.5"/>
+      <path d="M640 630c1.5-4 4.2-6 8-6s6.5 2 8 6" fill="none" stroke="#6F82A3" stroke-width="1.5" stroke-linecap="round"/>
+      <rect x="520" y="646" width="60" height="4" rx="2" fill="#2F7BFF" fill-opacity=".35"/>
+
+      <rect x="402" y="67" width="296" height="586" fill="#FFFFFF" opacity=".02" transform="skewX(-10) translate(-80 0)"/>
+    </g>
+
+    <!-- floating cards -->
+    <g transform="translate(92 118)">
+      <rect width="252" height="116" rx="20" fill="#071224" fill-opacity=".94" stroke="#35E0A1" stroke-opacity=".32"/>
+      <circle cx="34" cy="40" r="18" fill="#35E0A1" fill-opacity=".12" stroke="#35E0A1" stroke-opacity=".36"/>
+      <path d="M34 29l3.6 7.2 8 1.2-5.8 5.6 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.6 8-1.2z" fill="#35E0A1"/>
+      <text x="64" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.4" fill="#35E0A1">ACHIEVEMENT</text>
+      <text x="64" y="48" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F2F7FF">First Compile</text>
+      <text x="64" y="66" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">Level pertamamu selesai.</text>
+      <text x="64" y="86" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" fill="#FFC857">+50 XP</text>
+      <animateTransform attributeName="transform" type="translate" values="92 118;92 110;92 118" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(64 330)">
+      <rect width="262" height="110" rx="20" fill="#071224" fill-opacity=".94" stroke="#00E5FF" stroke-opacity=".28"/>
+      <rect x="18" y="18" width="38" height="38" rx="12" fill="#00E5FF" fill-opacity=".11" stroke="#00E5FF" stroke-opacity=".34"/>
+      <path d="M37 27l9 3v7c0 6-4 9-9 11-5-2-9-5-9-11v-7z" fill="none" stroke="#00E5FF" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M33 37l3 3 5-6" fill="none" stroke="#00E5FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="31" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#00E5FF">SIMULATED LABS</text>
+      <text x="68" y="51" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#F2F7FF">Cyber Security</text>
+      <text x="18" y="76" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">5 lab · flag · scoring · tanpa jaringan nyata</text>
+      <rect x="18" y="88" width="226" height="5" rx="2.5" fill="#102646"/>
+      <rect x="18" y="88" height="5" rx="2.5" fill="#00E5FF">
+        <animate attributeName="width" values="0;226;226;0" keyTimes="0;.45;.88;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <animateTransform attributeName="transform" type="translate" values="64 330;64 338;64 330" dur="6s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(128 510)">
+      <rect width="210" height="88" rx="20" fill="#071224" fill-opacity=".94" stroke="#35E0A1" stroke-opacity=".26"/>
+      <rect x="18" y="20" width="34" height="34" rx="11" fill="#35E0A1" fill-opacity=".1" stroke="#35E0A1" stroke-opacity=".3"/>
+      <rect x="28" y="31" width="14" height="11" rx="3" fill="none" stroke="#35E0A1" stroke-width="1.5"/>
+      <path d="M31 31v-3a4 4 0 018 0v3" fill="none" stroke="#35E0A1" stroke-width="1.5"/>
+      <text x="64" y="39" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F2F7FF">Offline-first</text>
+      <text x="64" y="54" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" fill="#8EA4C4">Data tetap di perangkat.</text>
+      <text x="18" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="7.5" letter-spacing=".8" fill="#35E0A1">ROOM + DATASTORE</text>
+      <animateTransform attributeName="transform" type="translate" values="128 510;128 504;128 510" dur="5.4s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(760 96)">
+      <rect width="258" height="118" rx="20" fill="#071224" fill-opacity=".94" stroke="#00E5FF" stroke-opacity=".3"/>
+      <text x="22" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.4" fill="#00E5FF">TODAY'S XP</text>
+      <text x="22" y="65" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2F7FF">+120</text>
+      <text x="108" y="65" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#00E5FF">XP</text>
+      <text x="22" y="88" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">Daily target 100 XP</text>
+      <text x="22" y="104" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="7" fill="#35E0A1">TARGET TERCAPAI ✓</text>
+      <g fill="url(#p-progress)">
+        <rect x="190" y="76" width="14" height="22" rx="4" opacity=".45">
+          <animate attributeName="height" values="12;22;12" dur="3.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="86;76;86" dur="3.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="210" y="62" width="14" height="36" rx="4" opacity=".65">
+          <animate attributeName="height" values="20;36;20" dur="4.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="78;62;78" dur="4.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="230" y="48" width="14" height="50" rx="4">
+          <animate attributeName="height" values="30;50;30" dur="3.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="68;48;68" dur="3.8s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="760 96;760 104;760 96" dur="5.2s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(780 290)">
+      <rect width="240" height="110" rx="20" fill="#071224" fill-opacity=".94" stroke="#FFC857" stroke-opacity=".3"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.3" fill="#FFC857">CURRENT STREAK</text>
+      <text x="20" y="66" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2F7FF">7</text>
+      <text x="48" y="66" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFC857">hari</text>
+      <text x="20" y="88" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">Jangan putus sekarang.</text>
+      <g>
+        <circle cx="196" cy="51" r="18" fill="#FFC857" fill-opacity=".1" stroke="#FFC857" stroke-opacity=".3"/>
+        <path d="M196 38c-5 6-8 11-8 16 0 5 3 8 8 8s8-3 8-8c0-5-3-10-8-16z" fill="#FFC857"/>
+        <path d="M196 46c-2 3-3 5-3 7 0 2 1 4 3 4s3-2 3-4c0-2-1-4-3-7z" fill="#071224" opacity=".45"/>
+      </g>
+      <g fill="#FFC857">
+        <circle cx="24" cy="98" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+        <circle cx="36" cy="98" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+        <circle cx="48" cy="98" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle cx="60" cy="98" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle>
+        <circle cx="72" cy="98" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="84" cy="98" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="96" cy="98" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="780 290;780 284;780 290" dur="6.2s" repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(742 486)">
+      <rect width="276" height="112" rx="20" fill="#071224" fill-opacity=".94" stroke="#7C6BFF" stroke-opacity=".32"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#B8B0FF">ANDROID DEVELOPMENT</text>
+      <text x="20" y="52" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F2F7FF">Level 12 / 30</text>
+      <text x="20" y="68" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#8EA4C4">State &amp; UI · Compose</text>
+      <rect x="20" y="80" width="236" height="6" rx="3" fill="#102646"/>
+      <rect x="20" y="80" height="6" rx="3" fill="url(#p-progress)">
+        <animate attributeName="width" values="0;94;94;0" keyTimes="0;.4;.86;1" dur="8.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="256" y="101" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="7.5" fill="#B8B0FF">40% COMPLETE</text>
+      <g transform="translate(230 44)">
+        <circle r="15" fill="#7C6BFF" fill-opacity=".1" stroke="#7C6BFF" stroke-opacity=".3"/>
+        <path d="M0-8l7 4v8l-7 4-7-4v-8z" fill="none" stroke="#B8B0FF" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M-3-1l2 2 4-5" fill="none" stroke="#B8B0FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="742 486;742 492;742 486" dur="5.7s" repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="356" cy="222" r="3" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="744" cy="248" r="2.5" fill="#7C6BFF">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="732" cy="450" r="3" fill="#35E0A1">
+      <animate attributeName="opacity" values="1;.2;1" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="360" cy="470" r="2.5" fill="#FFC857">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x=".75" y=".75" width="1098.5" height="718.5" rx="31.5" fill="none" stroke="#6AA4FF" stroke-opacity=".2"/>
+</svg>

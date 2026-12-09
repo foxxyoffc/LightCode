@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="journeyTitle journeyDesc">
+  <title id="journeyTitle">LightCode learning path</title>
+  <desc id="journeyDesc">Animated path from Foundation to Master across 30 levels per track.</desc>
+  <defs>
+    <linearGradient id="j-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030815"/>
+      <stop offset=".55" stop-color="#061024"/>
+      <stop offset="1" stop-color="#0B1B35"/>
+    </linearGradient>
+    <linearGradient id="j-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".3" stop-color="#2F7BFF"/>
+      <stop offset=".6" stop-color="#7C6BFF"/>
+      <stop offset=".82" stop-color="#FF6B81"/>
+      <stop offset="1" stop-color="#FFC857"/>
+    </linearGradient>
+    <linearGradient id="j-pill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#2F7BFF"/>
+    </linearGradient>
+    <radialGradient id="j-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2F7BFF" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="j-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2F7BFF" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="j-grid-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="j-grid-mask">
+      <rect width="1200" height="300" fill="url(#j-grid-fade)"/>
+    </mask>
+    <filter id="j-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="j-glow-filter" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="j-round">
+      <rect width="1200" height="300" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#j-round)">
+    <rect width="1200" height="300" fill="url(#j-bg)"/>
+    <rect width="1200" height="300" fill="url(#j-grid)" mask="url(#j-grid-mask)"/>
+    <g filter="url(#j-blur)" opacity=".75">
+      <circle cx="160" cy="60" r="150" fill="url(#j-glow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;30 18;-14 8;0 0" dur="17s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1060" cy="250" r="170" fill="url(#j-glow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-26 -12;16 -6;0 0" dur="21s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="60" y="45" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="2" fill="#00E5FF">LEARNING PATH</text>
+    <text x="60" y="78" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F2F7FF">Dari fondasi ke master, satu level setiap hari.</text>
+
+    <g transform="translate(902 32)">
+      <rect width="238" height="38" rx="19" fill="#00E5FF" fill-opacity=".07" stroke="#00E5FF" stroke-opacity=".28"/>
+      <circle cx="20" cy="19" r="3.5" fill="#35E0A1">
+        <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="34" y="23" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#A8B9D4">30 LEVEL / TRACK</text>
+    </g>
+
+    <!-- path -->
+    <line x1="130" y1="158" x2="1070" y2="158" stroke="#2F7BFF" stroke-opacity=".18" stroke-width="8" stroke-linecap="round"/>
+    <line x1="130" y1="158" x2="1070" y2="158" stroke="url(#j-line)" stroke-opacity=".75" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" values="0;-72" dur="3.6s" repeatCount="indefinite"/>
+    </line>
+
+    <g fill="#00E5FF">
+      <circle cx="0" cy="0" r="4" filter="url(#j-glow-filter)">
+        <animateMotion path="M130 158 L1070 158" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="2.5" fill="#FFC857">
+        <animateMotion path="M130 158 L1070 158" dur="8s" begin="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- nodes -->
+    <g font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <g transform="translate(130 158)">
+        <circle r="44" fill="#00E5FF" fill-opacity=".05"/>
+        <circle r="30" fill="#061024" stroke="#00E5FF" stroke-opacity=".55" stroke-width="1.5"/>
+        <circle r="38" fill="none" stroke="#00E5FF" stroke-opacity=".18" stroke-dasharray="2 7">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+        </circle>
+        <text y="5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#8EF3FF">01</text>
+        <text y="68" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="1.2" fill="#F2F7FF">FOUNDATION</text>
+        <text y="86" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">LEVEL 1–5</text>
+      </g>
+      <g transform="translate(365 158)">
+        <circle r="44" fill="#2F7BFF" fill-opacity=".05"/>
+        <circle r="30" fill="#061024" stroke="#6AA4FF" stroke-opacity=".5" stroke-width="1.5"/>
+        <circle r="38" fill="none" stroke="#6AA4FF" stroke-opacity=".18" stroke-dasharray="2 7">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+        </circle>
+        <text y="5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#A8C6FF">02</text>
+        <text y="68" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="1.2" fill="#F2F7FF">BASIC</text>
+        <text y="86" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">LEVEL 6–10</text>
+      </g>
+      <g transform="translate(600 158)">
+        <circle r="44" fill="#7C6BFF" fill-opacity=".06"/>
+        <circle r="30" fill="#061024" stroke="#9C8FFF" stroke-opacity=".55" stroke-width="1.5"/>
+        <circle r="38" fill="none" stroke="#9C8FFF" stroke-opacity=".2" stroke-dasharray="2 7">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+        </circle>
+        <text y="5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#C4BCFF">03</text>
+        <text y="68" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="1.2" fill="#F2F7FF">MEDIUM</text>
+        <text y="86" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">LEVEL 11–15</text>
+      </g>
+      <g transform="translate(835 158)">
+        <circle r="44" fill="#FF6B81" fill-opacity=".05"/>
+        <circle r="30" fill="#061024" stroke="#FF8D9E" stroke-opacity=".55" stroke-width="1.5"/>
+        <circle r="38" fill="none" stroke="#FF8D9E" stroke-opacity=".18" stroke-dasharray="2 7">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+        </circle>
+        <text y="5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#FFB3BE">04</text>
+        <text y="68" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="1.2" fill="#F2F7FF">PRO</text>
+        <text y="86" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">LEVEL 16–20</text>
+      </g>
+      <g transform="translate(1070 158)">
+        <circle r="44" fill="#FFC857" fill-opacity=".06"/>
+        <circle r="30" fill="#061024" stroke="#FFD27A" stroke-opacity=".6" stroke-width="1.5"/>
+        <circle r="38" fill="none" stroke="#FFD27A" stroke-opacity=".2" stroke-dasharray="2 7">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        </circle>
+        <text y="5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#FFE0A3">05</text>
+        <text y="68" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="1.2" fill="#F2F7FF">MASTER</text>
+        <text y="86" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">LEVEL 21–30</text>
+      </g>
+    </g>
+
+    <g transform="translate(60 264)">
+      <rect width="1080" height="1" fill="url(#j-line)" opacity=".18"/>
+      <text x="0" y="21" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" letter-spacing="1.2" fill="#6F82A3">10 TRACK × 30 LEVEL = 300 LEVEL</text>
+      <text x="1080" y="21" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" letter-spacing="1.2" fill="#6F82A3">XP · QUEST · TITLE · ACHIEVEMENT</text>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="298.5" rx="27.5" fill="none" stroke="#6AA4FF" stroke-opacity=".2"/>
+</svg>

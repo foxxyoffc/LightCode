@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">LightCode footer</title>
+  <desc id="footerDesc">Animated footer with waves, the LightCode wordmark, a verified owner badge, and contact details.</desc>
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030815"/>
+      <stop offset=".55" stop-color="#061024"/>
+      <stop offset="1" stop-color="#0B1B35"/>
+    </linearGradient>
+    <linearGradient id="f-brand" x1="0" y1="0" x2="1" y2="0">
+      <animate attributeName="x1" values="-.4;1.3;-.4" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values=".4;2.1;.4" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#6AA4FF"/>
+      <stop offset=".48" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <linearGradient id="f-wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#2F7BFF" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#7C6BFF" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="f-wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C6BFF" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#00E5FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity=".16"/>
+    </linearGradient>
+    <radialGradient id="f-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2F7BFF" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="f-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="f-glow-filter" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="f-round">
+      <rect width="1200" height="240" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#f-round)">
+    <rect width="1200" height="240" fill="url(#f-bg)"/>
+    <g filter="url(#f-blur)" opacity=".8">
+      <circle cx="180" cy="40" r="150" fill="url(#f-glow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;30 20;-16 10;0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1030" cy="220" r="160" fill="url(#f-glow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-28 -14;16 -8;0 0" dur="22s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#00E5FF" opacity=".09">
+      <text x="44" y="60">&lt;/&gt;</text>
+      <text x="1110" y="60">fun</text>
+      <text x="60" y="196">xp++</text>
+      <text x="1090" y="196">level</text>
+    </g>
+
+    <g fill="#6AA4FF">
+      <circle cx="300" cy="48" r="1.6"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="900" cy="60" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="36" r="1.8"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="250" cy="112" r="1.1"><animate attributeName="opacity" values="1;.2;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <text x="600" y="69" text-anchor="middle" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5" fill="url(#f-brand)" filter="url(#f-glow-filter)">LightCode</text>
+    <text x="600" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="2.2" fill="#8EA4C4">BELAJAR TEKNOLOGI · NAIK LEVEL · KUASAI MASA DEPAN</text>
+
+    <line x1="430" y1="113" x2="770" y2="113" stroke="#2F7BFF" stroke-opacity=".3"/>
+    <circle cx="600" cy="113" r="2.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(545 129)">
+      <g transform="scale(.36)">
+        <path fill="#1D9BF0" d="M24 2.2l4.4 4.1 5.9-.8 2.2 5.5 5.5 2.2-.8 5.9 4.1 4.4-4.1 4.4.8 5.9-5.5 2.2-2.2 5.5-5.9-.8L24 45.8l-4.4-4.1-5.9.8-2.2-5.5-5.5-2.2.8-5.9-4.1-4.4 4.1-4.4-.8-5.9 5.5-2.2 2.2-5.5 5.9.8z"/>
+        <path fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" d="M13.8 24.5l6.4 6.2 14-13.4"/>
+      </g>
+      <text x="25" y="15" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F2F7FF">Foxxy Offc</text>
+      <text x="96" y="15" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" fill="#6F82A3">OWNER</text>
+    </g>
+
+    <text x="600" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#8EA4C4">github.com/foxxyoffc  ·  wa.me/6281997149736  ·  mzakifarel@gmail.com</text>
+    <text x="600" y="186" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing=".7" fill="#6F82A3">© 2026 FOXXY OFFC · LIGHTCODE v1.0.0 · NATIVE ANDROID · OFFLINE-FIRST</text>
+
+    <g>
+      <path d="M0 202 Q150 180 300 202 T600 202 T900 202 T1200 202 T1500 202 T1800 202 T2100 202 T2400 202 V240 H0 Z" fill="url(#f-wave2)">
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="24s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 214 Q150 192 300 214 T600 214 T900 214 T1200 214 T1500 214 T1800 214 T2100 214 T2400 214 V240 H0 Z" fill="url(#f-wave1)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="19s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 226 Q150 210 300 226 T600 226 T900 226 T1200 226 T1500 226 T1800 226 T2100 226 T2400 226 V240 H0 Z" fill="#030815" opacity=".8">
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="238.5" rx="27.5" fill="none" stroke="#6AA4FF" stroke-opacity=".2"/>
+</svg>

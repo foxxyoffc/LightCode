@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">LightCode — Belajar teknologi, naik level, kuasai masa depan</title>
+  <desc id="heroDesc">Animated banner for LightCode, a native Android learning and gamification app.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030815"/>
+      <stop offset=".5" stop-color="#061024"/>
+      <stop offset="1" stop-color="#0B1B35"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2F7BFF" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7C6BFF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#7C6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <animate attributeName="x1" values="-.4;1.3;-.4" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values=".4;2.1;.4" dur="10s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#6AA4FF"/>
+      <stop offset=".45" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".55" stop-color="#2F7BFF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#00E5FF" stop-opacity=".7"/>
+      <stop offset=".55" stop-color="#2F7BFF" stop-opacity=".8"/>
+      <stop offset=".85" stop-color="#7C6BFF" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7C6BFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".5" stop-color="#2F7BFF"/>
+      <stop offset="1" stop-color="#7C6BFF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2F7BFF" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".7"/>
+      <stop offset=".72" stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="560" fill="url(#gridFade)"/>
+    </mask>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <clipPath id="round">
+      <rect width="1200" height="560" rx="32"/>
+    </clipPath>
+    <clipPath id="termClip">
+      <rect x="720" y="145" width="400" height="250" rx="22"/>
+    </clipPath>
+    <clipPath id="ctaClip">
+      <rect x="64" y="352" width="200" height="52" rx="26"/>
+    </clipPath>
+    <clipPath id="termTypeClip">
+      <rect x="758" y="313" width="180" height="19">
+        <animate attributeName="width" values="0;180;180;0" keyTimes="0;.3;.86;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="560" fill="url(#bg)"/>
+    <rect width="1200" height="560" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- drifting aurora -->
+    <g filter="url(#bigBlur)" opacity=".9">
+      <circle cx="210" cy="120" r="210" fill="url(#glowBlue)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;46 24;-22 12;0 0" dur="19s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1010" cy="470" r="230" fill="url(#glowViolet)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-40 -18;24 -8;0 0" dur="23s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="700" cy="30" r="170" fill="url(#glowCyan)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;30 26;-16 12;0 0" dur="16s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- code rain -->
+    <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="18" fill="#00E5FF" opacity=".11">
+      <g>
+        <text x="34" y="90">const</text>
+        <text x="34" y="122">level</text>
+        <text x="34" y="154">+120</text>
+        <text x="34" y="186">learn</text>
+        <text x="34" y="218">build</text>
+        <animateTransform attributeName="transform" type="translate" values="0 -90;0 590" dur="20s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <text x="172" y="160">fun</text>
+        <text x="172" y="192">track()</text>
+        <text x="172" y="224">xp++</text>
+        <text x="172" y="256">quest</text>
+        <animateTransform attributeName="transform" type="translate" values="0 -160;0 590" dur="27s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <text x="560" y="120">SELECT</text>
+        <text x="560" y="152">FROM</text>
+        <text x="560" y="184">skills</text>
+        <text x="560" y="216">WHERE</text>
+        <animateTransform attributeName="transform" type="translate" values="0 -120;0 610" dur="31s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <text x="1140" y="60">Kotlin</text>
+        <text x="1140" y="92">Compose</text>
+        <text x="1140" y="124">Room</text>
+        <text x="1140" y="156">Flow</text>
+        <animateTransform attributeName="transform" type="translate" values="0 -60;0 610" dur="24s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- left copy -->
+    <g>
+      <rect x="64" y="62" width="310" height="34" rx="17" fill="#00E5FF" fill-opacity=".07" stroke="#00E5FF" stroke-opacity=".28"/>
+      <circle cx="82" cy="79" r="3.5" fill="#35E0A1">
+        <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="94" y="83.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" letter-spacing="1.7" fill="#8EF3FF">NATIVE ANDROID · OFFLINE-FIRST</text>
+
+      <text x="62" y="207" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-4" filter="url(#softGlow)">
+        <tspan fill="#F2F7FF">Light</tspan><tspan fill="url(#brand)">Code</tspan>
+      </text>
+
+      <text x="66" y="254" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#D7E4F7">Belajar teknologi. Naik level. Kuasai masa depan.</text>
+
+      <text x="66" y="292" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#8EA4C4">Platform belajar programming &amp; teknologi bergaya game untuk Android.</text>
+      <text x="66" y="316" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#6F82A3">10 track · 300 level · 23 achievement · 5 cyber lab · ID + EN</text>
+
+      <g>
+        <rect x="64" y="352" width="200" height="52" rx="26" fill="url(#cta)"/>
+        <g clip-path="url(#ctaClip)">
+          <rect x="64" y="352" width="24" height="52" fill="#FFFFFF" opacity=".24">
+            <animate attributeName="x" values="64;264;264" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+            <animate attributeName="width" values="24;80;24" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <path d="M90 371l13 7-13 7z" fill="#04101F"/>
+        <text x="180" y="384" text-anchor="middle" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#04101F">Mulai Belajar</text>
+        <rect x="278" y="352" width="224" height="52" rx="26" fill="#061024" fill-opacity=".45" stroke="#2F7BFF" stroke-opacity=".42"/>
+        <text x="390" y="383" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#A8B9D4">10 TRACK · 300 LEVEL</text>
+      </g>
+
+      <g font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+        <line x1="200" y1="438" x2="200" y2="482" stroke="#2F7BFF" stroke-opacity=".24"/>
+        <line x1="354" y1="438" x2="354" y2="482" stroke="#2F7BFF" stroke-opacity=".24"/>
+        <line x1="512" y1="438" x2="512" y2="482" stroke="#2F7BFF" stroke-opacity=".24"/>
+        <text x="64" y="458" font-size="30" font-weight="800" fill="#F2F7FF">10</text>
+        <text x="64" y="477" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#6F82A3">TRACK</text>
+        <text x="216" y="458" font-size="30" font-weight="800" fill="#F2F7FF">300</text>
+        <text x="216" y="477" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#6F82A3">LEVEL</text>
+        <text x="370" y="458" font-size="30" font-weight="800" fill="#F2F7FF">23</text>
+        <text x="370" y="477" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#6F82A3">ACHIEVEMENT</text>
+        <text x="528" y="458" font-size="30" font-weight="800" fill="#F2F7FF">5</text>
+        <text x="528" y="477" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#6F82A3">CYBER LAB</text>
+      </g>
+    </g>
+
+    <!-- right visual -->
+    <g>
+      <g opacity=".55">
+        <circle cx="925" cy="293" r="208" fill="none" stroke="url(#ring)" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="2 13">
+          <animateTransform attributeName="transform" type="rotate" from="0 925 293" to="360 925 293" dur="44s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="925" cy="293" r="170" fill="none" stroke="#00E5FF" stroke-opacity=".2" stroke-width="1.2" stroke-dasharray="30 20">
+          <animateTransform attributeName="transform" type="rotate" from="360 925 293" to="0 925 293" dur="30s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="925" cy="293" r="136" fill="none" stroke="#7C6BFF" stroke-opacity=".18" stroke-width="1" stroke-dasharray="3 10">
+          <animateTransform attributeName="transform" type="rotate" from="0 925 293" to="360 925 293" dur="22s" repeatCount="indefinite"/>
+        </circle>
+        <g>
+          <circle cx="755" cy="293" r="4" fill="#00E5FF"/>
+          <circle cx="1095" cy="293" r="2.5" fill="#7C6BFF"/>
+          <animateTransform attributeName="transform" type="rotate" from="0 925 293" to="360 925 293" dur="18s" repeatCount="indefinite"/>
+        </g>
+      </g>
+
+      <rect x="720" y="145" width="400" height="250" rx="22" fill="#020A18" fill-opacity=".72" filter="url(#cardGlow)" opacity=".55"/>
+      <g clip-path="url(#termClip)">
+        <rect x="720" y="145" width="400" height="250" rx="22" fill="#071224" fill-opacity=".94" stroke="#2F7BFF" stroke-opacity=".4"/>
+        <rect x="720" y="145" width="400" height="42" fill="#0B1B35" fill-opacity=".8"/>
+        <line x1="720" y1="187" x2="1120" y2="187" stroke="#2F7BFF" stroke-opacity=".2"/>
+        <circle cx="742" cy="166" r="4.5" fill="#FF6B81"/>
+        <circle cx="760" cy="166" r="4.5" fill="#FFC857"/>
+        <circle cx="778" cy="166" r="4.5" fill="#35E0A1"/>
+        <text x="798" y="171" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#6F82A3">lightcode.session</text>
+        <circle cx="1085" cy="166" r="3" fill="#35E0A1">
+          <animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1096" y="170" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#35E0A1">LIVE</text>
+
+        <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">
+          <text x="742" y="215" fill="#6F82A3">$</text>
+          <text x="758" y="215" fill="#D7E4F7">lightcode --continue</text>
+          <text x="742" y="243" fill="#35E0A1">✓</text>
+          <text x="758" y="243" fill="#D7E4F7">Android Development</text>
+          <text x="1084" y="243" text-anchor="end" font-size="11" fill="#6F82A3">12 / 30</text>
+          <text x="742" y="271" fill="#35E0A1">✓</text>
+          <text x="758" y="271" fill="#D7E4F7">Daily quest</text>
+          <text x="1084" y="271" text-anchor="end" font-size="11" fill="#6F82A3">3 / 3</text>
+          <text x="742" y="299" fill="#00E5FF">+120 XP</text>
+          <text x="834" y="299" fill="#FFC857">streak 7 days</text>
+          <text x="742" y="327" fill="#00E5FF">&gt;</text>
+          <g clip-path="url(#termTypeClip)">
+            <text x="758" y="327" fill="#8EF3FF">Build a Compose screen</text>
+          </g>
+          <rect x="758" y="316" width="2" height="14" fill="#00E5FF">
+            <animate attributeName="x" values="758;938;938;758" keyTimes="0;.3;.86;1" dur="8s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+
+        <text x="742" y="352" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#6F82A3">NEXT LEVEL · 62%</text>
+        <text x="1098" y="352" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#6F82A3">2,480 XP</text>
+        <rect x="742" y="362" width="356" height="6" rx="3" fill="#102646"/>
+        <rect x="742" y="362" height="6" rx="3" fill="url(#cta)">
+          <animate attributeName="width" values="0;222;222;0" keyTimes="0;.45;.86;1" dur="7s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- floating status cards -->
+      <g transform="rotate(-6 704 124)">
+        <rect x="634" y="98" width="140" height="52" rx="15" fill="#0B1B35" fill-opacity=".94" stroke="#00E5FF" stroke-opacity=".36"/>
+        <text x="704" y="121" text-anchor="middle" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#00E5FF">+120 XP</text>
+        <text x="704" y="137" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" letter-spacing="1.4" fill="#6F82A3">LEVEL UP</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" repeatCount="indefinite" additive="sum"/>
+      </g>
+
+      <g transform="rotate(4 1094 112)">
+        <rect x="1028" y="82" width="132" height="60" rx="15" fill="#0B1B35" fill-opacity=".94" stroke="#35E0A1" stroke-opacity=".35"/>
+        <circle cx="1048" cy="112" r="9" fill="#35E0A1" fill-opacity=".14" stroke="#35E0A1" stroke-opacity=".4"/>
+        <path d="M1044 112l3 3 5-7" fill="none" stroke="#35E0A1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1065" y="108" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#35E0A1">UNLOCKED</text>
+        <text x="1065" y="124" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#D7E4F7">First Compile</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="4.6s" repeatCount="indefinite" additive="sum"/>
+      </g>
+
+      <g transform="rotate(3 725 448)">
+        <rect x="648" y="420" width="154" height="56" rx="16" fill="#0B1B35" fill-opacity=".94" stroke="#FFC857" stroke-opacity=".34"/>
+        <path d="M668 438c8 0 12 7 12 14 0 8-7 12-12 12s-12-4-12-12c0-7 4-14 12-14z" fill="#FFC857" fill-opacity=".14" stroke="#FFC857" stroke-opacity=".45"/>
+        <path d="M668 441c-3 4-5 7-5 10 0 3 2 6 5 6s5-3 5-6c0-3-2-6-5-10z" fill="#FFC857"/>
+        <text x="690" y="444" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFC857">DAILY STREAK</text>
+        <text x="690" y="460" font-family="'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#D7E4F7">7 days strong</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite" additive="sum"/>
+      </g>
+
+      <g transform="rotate(-4 1098 451)">
+        <rect x="1038" y="430" width="120" height="42" rx="21" fill="#0B1B35" fill-opacity=".94" stroke="#2F7BFF" stroke-opacity=".38"/>
+        <circle cx="1058" cy="451" r="3.5" fill="#35E0A1">
+          <animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1070" y="455" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#A8B9D4">OFFLINE</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="5.4s" repeatCount="indefinite" additive="sum"/>
+      </g>
+    </g>
+
+    <!-- animated baseline -->
+    <line x1="64" y1="518" x2="1136" y2="518" stroke="url(#rule)" stroke-width="1.5"/>
+    <circle cx="64" cy="518" r="3" fill="#00E5FF" filter="url(#softGlow)">
+      <animate attributeName="cx" values="64;1136;64" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="558.5" rx="31.5" fill="none" stroke="#6AA4FF" stroke-opacity=".22"/>
+</svg>
